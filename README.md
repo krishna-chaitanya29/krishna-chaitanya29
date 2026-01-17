@@ -110,6 +110,6 @@
 
 ## 🔗 Connect With Me
 
-- 💼 LinkedIn: https://linkedin.com/in/krishna
+- 💼 LinkedIn: https://linkedin.com/in/krishna](https://www.linkedin.com/in/krishna-chaitanya-koti-162b71279/
 - 📧 Email: kc.koti85131@gmail.com
 - 🐙 GitHub: https://github.com/krishna-chaitanya29
